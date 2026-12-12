@@ -65,33 +65,7 @@
 <!-- ===================== INTRO ===================== -->
 <div class="intro" id="intro" aria-hidden="true">
   <div class="intro__inner">
-    <svg class="intro__mark" viewBox="0 0 240 200" role="presentation" focusable="false">
-      <defs>
-        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#e8cf94"/>
-          <stop offset="55%" stop-color="#c9a24b"/>
-          <stop offset="100%" stop-color="#a97f2e"/>
-        </linearGradient>
-      </defs>
-      <g fill="none" stroke="url(#gold)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <path class="intro__arc" pathLength="1" d="M196 73 A80 80 0 1 1 161 31" stroke-width="1.2"/>
-        <path class="intro__line intro__line--1" pathLength="1" d="M198 62 C196 58 193 56 189 55 L172 52 L170 42 L164 50 C162 53 163 56 166 58 C169 60 172 64 174 68"/>
-        <path class="intro__line intro__line--2" pathLength="1" d="M198 62 C196 65 192 67 187 68 C182 69 178 69 174 68"/>
-        <path class="intro__line intro__line--3" pathLength="1" d="M166 58 C160 62 152 66 146 70"/>
-        <path class="intro__line intro__line--4" pathLength="1" d="M176 70 C170 78 163 85 158 92"/>
-        <path class="intro__line intro__line--5" pathLength="1" d="M146 70 C128 75 104 73 88 77 C84 78 81 79 78 80"/>
-        <path class="intro__line intro__line--6" pathLength="1" d="M78 80 C64 86 52 94 44 106 C42 109 41 112 42 115" stroke-width="1.4"/>
-        <path class="intro__line intro__line--7" pathLength="1" d="M158 92 C162 102 162 110 158 116"/>
-        <path class="intro__line intro__line--8" pathLength="1" d="M158 116 C140 114 122 110 108 104"/>
-        <path class="intro__line intro__line--9" pathLength="1" d="M80 80 C92 86 98 96 94 106 C91 112 86 115 82 118"/>
-        <path class="intro__line intro__line--10" pathLength="1" d="M158 116 C161 130 162 144 162 158 L170 158"/>
-        <path class="intro__line intro__line--11" pathLength="1" d="M150 114 C147 130 146 144 147 158 L155 158"/>
-        <path class="intro__line intro__line--12" pathLength="1" d="M82 118 C76 128 72 140 71 158 L63 158"/>
-        <path class="intro__line intro__line--13" pathLength="1" d="M94 106 C88 116 82 128 80 140 C79 148 79 154 79 158 L71 158"/>
-      </g>
-    </svg>
-    <p class="intro__name">Aura Pet</p>
-    <p class="intro__sub">Estética Animal</p>
+    <canvas id="introLogo" style="width:min(80vw,400px);height:auto;display:block;margin:auto"></canvas>
   </div>
 </div>
 
@@ -454,5 +428,6 @@
 </svg>
 
 <script src="assets/main.js"></script>
+<script src="assets/intro.js"></script>
 </body>
 </html>

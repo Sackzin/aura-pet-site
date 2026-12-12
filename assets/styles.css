@@ -673,3 +673,4 @@ button{font:inherit;color:inherit}
 .tile{grid-row:auto!important;grid-column:auto!important}
 .hero__media img{object-position:50% 45%}
 @media(min-width:900px){:has(>.tile){grid-template-columns:repeat(4,1fr)!important}.tile img{aspect-ratio:3/4!important}}
+.intro{background:#f2eee6}

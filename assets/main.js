@@ -21,14 +21,14 @@
   }
 
   let seen = false;
-  try { seen = sessionStorage.getItem('aura-intro') === '1'; } catch (e) {}
+  try { seen = sessionStorage.getItem('aura-intro-2') === '1'; } catch (e) {}
 
   if (!intro || reduceMotion || seen) {
     if (intro) intro.style.display = 'none';
     body.classList.remove('intro-lock');
   } else {
-    try { sessionStorage.setItem('aura-intro', '1'); } catch (e) {}
-    setTimeout(endIntro, 2600);
+    try { sessionStorage.setItem('aura-intro-2', '1'); } catch (e) {}
+    setTimeout(endIntro, 3900);
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') endIntro();
     });
